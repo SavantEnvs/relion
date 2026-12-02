@@ -1,0 +1,9 @@
+project: savantenvs/relion
+target: fuzz-scheme
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-scheme/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_scheme
+    libfuzzer: true
+    timeout: 10

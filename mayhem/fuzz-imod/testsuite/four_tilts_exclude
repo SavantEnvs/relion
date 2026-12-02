@@ -1,0 +1,27 @@
+$newstack -StandardInput
+InputFile	ts.mrc
+OutputFile	ts.ali
+TransformFile	ts.xf
+SizeToOutputInXandY	64,64
+BinByFactor	1
+
+@@
+$tilt -StandardInput
+InputProjections ts.ali
+IMAGEBINNED 1
+TILTFILE ts.tlt
+THICKNESS 40
+FULLIMAGE 64 64
+EXCLUDELIST 2
+
+@@
+   1.0000000   0.0000000   0.0000000   1.0000000       0.000       0.000
+   1.0000000   0.0000000   0.0000000   1.0000000       0.000       0.000
+   1.0000000   0.0000000   0.0000000   1.0000000       0.000       0.000
+   1.0000000   0.0000000   0.0000000   1.0000000       0.000       0.000
+
+@@
+ -45.00
+ -15.00
+  15.00
+  45.00

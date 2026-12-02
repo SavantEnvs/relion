@@ -1,0 +1,4 @@
+job_type == 1
+is_continue == false
+Input movies: == Movies/*.tiff
+Bfactor: == 150

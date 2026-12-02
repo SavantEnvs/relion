@@ -1,0 +1,9 @@
+project: savantenvs/relion
+target: fuzz-imagic
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-imagic/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_imagic
+    libfuzzer: true
+    timeout: 10

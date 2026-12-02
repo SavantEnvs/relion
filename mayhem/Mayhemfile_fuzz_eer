@@ -1,0 +1,11 @@
+project: savantenvs/relion
+target: fuzz-eer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-eer/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_eer
+    libfuzzer: true
+    # seeds exceed Mayhem's default 8192-byte input cap (eer7bit_2k.eer is 29053 bytes); keep them whole
+    max_length: 65536
+    timeout: 10

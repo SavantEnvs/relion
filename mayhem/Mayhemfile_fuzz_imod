@@ -1,0 +1,9 @@
+project: savantenvs/relion
+target: fuzz-imod
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-imod/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_imod
+    libfuzzer: true
+    timeout: 10

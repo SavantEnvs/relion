@@ -1,0 +1,9 @@
+project: savantenvs/relion
+target: fuzz-mrc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-mrc/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mrc
+    libfuzzer: true
+    timeout: 10

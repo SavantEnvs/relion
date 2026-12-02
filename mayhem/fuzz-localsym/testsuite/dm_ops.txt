@@ -1,0 +1,16 @@
+0# DM-format local symmetry operators
+MASKFILENAME mask1.mrc
+ROTA EULER 10.0 20.0 30.0
+TRAN 1.0 2.0 3.0
+ROTA POLAR 30.0 45.0 120.0
+TRAN 0.5 -1.5 2.0
+ROTA MATRIX 0.0 -1.0 0.0
+1.0 0.0 0.0
+0.0 0.0 1.0
+TRAN -3.0 0.0 4.0
+MASKFILENAME mask2.mrc
+OMAT
+1.0 0.0 0.0
+0.0 0.0 -1.0
+0.0 1.0 0.0
+5.0 6.0 7.0

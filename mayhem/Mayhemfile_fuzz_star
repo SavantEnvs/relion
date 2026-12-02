@@ -1,0 +1,11 @@
+project: savantenvs/relion
+target: fuzz-star
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-star/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_star
+    libfuzzer: true
+    # seeds exceed Mayhem's default 8192-byte input cap (mtf_k2.star is 15406 bytes); keep them whole
+    max_length: 65536
+    timeout: 10
